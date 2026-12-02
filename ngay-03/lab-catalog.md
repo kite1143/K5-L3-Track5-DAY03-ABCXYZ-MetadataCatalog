@@ -29,9 +29,9 @@
 
 | Tiêu chí | Điểm | Ghi chú |
 | --- | --- | --- |
-| Thuật ngữ đủ ba thành phần | | |
-| Người duyệt đúng tầng | | |
-| Catalog có owner nghiệp vụ | | |
-| Lineage và lỗi | | |
-| Hợp đồng kiểm tra được | | |
-| Tổng | 0/100 | |
+| Thuật ngữ đủ ba thành phần | 20 | Cả "Chuyến hoàn thành", "Doanh thu theo kênh" và 8 thuật ngữ còn lại đều đủ sự kiện, khoảng thời gian (UTC+7) và hệ thống nguồn. |
+| Người duyệt đúng tầng | 20 | Thuật ngữ dùng chung nhiều khối ghi một chức danh đúng tầng (`Chủ tịch hội đồng dữ liệu`); dùng một khối ghi `Trưởng khối Vận hành` / `Trưởng khối Tài chính`, không ghi "hội đồng" chung chung. |
+| Catalog có owner nghiệp vụ | 20 | 8/8 bộ dữ liệu trên đường đi doanh thu có Owner là chức danh nghiệp vụ tách biệt với Steward và Custodian (`IT`, `Data Engineering`), cột dữ liệu cá nhân ghi đúng `Có`/`Không`. |
+| Lineage và lỗi | 20 | Lineage vẽ tay đủ 8 bộ dữ liệu (kèm bước ngoài SQL `su_kien_ung_dung --> chuyen_di`); chỉ rõ `doi_tac` giảm 18,9% do lỗi đơn vị `nghin_VND` (67/287 dòng) còn `doanh_nghiep` giảm 18,4% do giảm số chuyến thật (205 → 172), kèm truy vấn đối chiếu. |
+| Hợp đồng kiểm tra được | 20 | Hợp đồng `chuyen_di` có đơn vị `VND`, ngưỡng chất lượng bằng số (`0 mã trùng`, `100%`, `0%`) và thời hạn báo trước `14 ngày`. |
+| Tổng | 100/100 | Quan sát viên (`kite1143`) đã rà soát đủ 5 file Lab 3 theo `RUBRIC.md`. |

@@ -6,16 +6,31 @@ Mọi tên trong sơ đồ phải có một dòng trong catalog (`README.md`).
 
 ```mermaid
 flowchart LR
+    su_kien_ung_dung --> chuyen_di
+    chuyen_di --> stg_chuyen_di
+    thanh_toan --> stg_thanh_toan
+    stg_chuyen_di --> doanh_thu_theo_kenh
+    stg_thanh_toan --> doanh_thu_theo_kenh
+    doanh_thu_theo_kenh --> dashboard_doanh_thu
+    dashboard_doanh_thu --> phan_bo_ngan_sach
 ```
 
 | Bước | Bộ dữ liệu | Phép biến đổi | Có thể làm đổi con số? | Đổi thì ai phải được báo |
 | --- | --- | --- | --- | --- |
+| 1 | su_kien_ung_dung | Ghi nhận nhật ký sự kiện đặt, nhận, đón, kết thúc, hủy chuyến từ ứng dụng đặt xe (ngoài SQL) | Có (mất hoặc trễ sự kiện kết thúc/hủy làm sai trạng thái chuyến) | Trưởng khối Vận hành, Steward dữ liệu Vận hành |
+| 2 | chuyen_di | Tổng hợp thành 1 dòng/chuyến kèm kênh, đối tác, trạng thái và `gia_cuoc_vnd` (ngoài SQL) | Có (thay đổi quy tắc gán `trang_thai` hoặc mốc `ket_thuc_luc`) | Trưởng khối Vận hành, Giám đốc Tài chính, Trưởng nhóm Phân tích kinh doanh |
+| 3 | thanh_toan | Ghi nhận giao dịch thanh toán/hoàn tiền từ hệ thống thanh toán theo `chuyen_id` và `doi_tac_id` (ngoài SQL) | Có (đổi `don_vi` tiền tệ, `so_tien` hoặc chậm cập nhật hoàn tiền) | Giám đốc Tài chính, Trưởng Marketing, Trưởng nhóm Phân tích kinh doanh |
+| 4 | stg_chuyen_di | Lọc các chuyến có `trang_thai = 'hoan_thanh'` từ `chuyen_di` | Có (thay đổi điều kiện lọc chuyến hoàn thành làm đổi `so_chuyen`) | Trưởng khối Vận hành, Giám đốc Tài chính, Trưởng nhóm Phân tích kinh doanh |
+| 5 | stg_thanh_toan | Lọc giao dịch có `trang_thai = 'thanh_cong'` từ `thanh_toan` | Có (thay đổi trạng thái lọc hoặc thiếu chuẩn hóa `don_vi`) | Giám đốc Tài chính, Trưởng nhóm Phân tích kinh doanh, Trưởng Marketing |
+| 6 | doanh_thu_theo_kenh | `LEFT JOIN` `stg_chuyen_di` với `stg_thanh_toan` theo `chuyen_id`, nhóm theo `date(ket_thuc_luc)` và `kenh`, tính `COUNT(*)` và `COALESCE(SUM(t.so_tien), 0)` | Có (`LEFT JOIN` + `COALESCE` tính chuyến chưa thanh toán là 0; cộng thẳng `so_tien` dễ sai khi khác đơn vị tiền) | Giám đốc Tài chính, Trưởng nhóm Phân tích kinh doanh, Trưởng Marketing |
+| 7 | dashboard_doanh_thu | Tổng hợp theo tuần (bắt đầu thứ Hai) và kênh, tính `thay_doi_pct` so với tuần trước bằng `LAG` | Có (thay đổi quy tắc cắt tuần hoặc xử lý khi doanh thu tuần trước bằng 0) | Trưởng nhóm Phân tích kinh doanh, Giám đốc Tài chính, Trưởng Marketing |
+| 8 | phan_bo_ngan_sach | Lấy tuần gần nhất trên dashboard, tính tỷ trọng doanh thu từng kênh để phân bổ ngân sách quảng cáo | Có (tỷ trọng doanh thu sai kéo theo chia sai ngân sách giữa các kênh) | Trưởng Marketing, Giám đốc Tài chính |
 
 ## Phân tích tác động
 
 Nếu `thanh_toan` thay đổi, lệnh `lineage.py --tac-dong thanh_toan` cho thấy bốn bảng bị ảnh hưởng gồm `stg_thanh_toan`, `doanh_thu_theo_kenh`, `dashboard_doanh_thu` và `phan_bo_ngan_sach`.
 
-Người phải được báo trước: (chưa chọn).
+Người phải được báo trước: Giám đốc Tài chính (owner của `thanh_toan`, `stg_thanh_toan`, `doanh_thu_theo_kenh`), Trưởng khối Tài chính (bên dùng Khối Tài chính), Trưởng nhóm Phân tích kinh doanh (owner của `dashboard_doanh_thu` và đầu mối xây dashboard), và Trưởng Marketing (owner của `phan_bo_ngan_sach` và bên dùng Marketing).
 
 Trong [hợp đồng `chuyen_di`](hop-dong-chuyen-di.md#bên-dùng), Trưởng nhóm Phân tích kinh doanh là đầu mối của bên xây dashboard, còn Trưởng Marketing là đầu mối của bên dùng doanh thu để đề xuất ngân sách. Đối chiếu hai đầu mối này với [owner của các bảng bị ảnh hưởng](README.md) khi nhóm hoàn thiện catalog.
 

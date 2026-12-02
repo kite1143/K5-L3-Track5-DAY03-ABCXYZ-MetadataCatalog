@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 03
 
 - **Tên nhóm:** ABCXYZ
-- **Lớp:** Chưa cung cấp thông tin lớp.
+- **Lớp:** L3 Track 5
 
 ## Thành viên và mảng trong Lab 3
 
@@ -32,8 +32,8 @@ Chưa có dữ liệu về vai đã đảm nhiệm thực tế. Bảng dưới l
 
 ### @kite1143
 
-- **Phần tôi đã đóng góp:** Thành viên tự bổ sung theo hoạt động thực tế.
-- **Điều tôi học được:** Thành viên tự bổ sung.
+- **Phần tôi đã đóng góp:** Điền catalog 8 bộ dữ liệu đầu trên đường đi của doanh thu (`su_kien_ung_dung` đến `phan_bo_ngan_sach`), vẽ tay sơ đồ lineage (`capstone/catalog/lineage-doanh-thu-theo-kenh.md`) và rà soát chấm điểm theo rubric với vai trò quan sát viên.
+- **Điều tôi học được:** Phân biệt rõ Owner (chức danh nghiệp vụ chịu trách nhiệm về ý nghĩa dữ liệu), Steward và Custodian (Data Engineering/IT), cũng như cách đối chiếu lineage vẽ tay với lineage sinh tự động từ SQL để phát hiện bước nằm ngoài truy vấn và điểm làm đổi số liệu.
 
 ### @SonVinUni
 
