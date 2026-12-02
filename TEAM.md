@@ -37,5 +37,5 @@ Chưa có dữ liệu về vai đã đảm nhiệm thực tế. Bảng dưới l
 
 ### @SonVinUni
 
-- **Phần tôi đã đóng góp:** Thành viên tự bổ sung theo hoạt động thực tế.
-- **Điều tôi học được:** Thành viên tự bổ sung.
+- **Phần tôi đã đóng góp:** Tôi chạy pipeline doanh thu, tạo lineage từ SQL và kiểm tra những bảng nào bị ảnh hưởng khi `thanh_toan` thay đổi.
+- **Điều tôi học được:** Khi thấy doanh thu giảm, tôi xem thêm số chuyến và doanh thu bình quân mỗi chuyến. Nếu hai số liệu biến động khác nhau, tôi kiểm tra lại cách tính trong SQL trước khi kết luận.
