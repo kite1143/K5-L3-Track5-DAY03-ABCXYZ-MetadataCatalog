@@ -1,35 +1,41 @@
 # TEAM · Track 5 · Day 03
 
-- **Tên nhóm** ABCXYZ
-- **Lớp** L3 Track 5
+- **Tên nhóm:** ABCXYZ
+- **Lớp:** Chưa cung cấp thông tin lớp.
 
 ## Thành viên và mảng trong Lab 3
 
-Điền một dòng cho mỗi thành viên. Lab chia hai mảng: **nghiệp vụ** (thuật ngữ, catalog, golden record, hợp đồng) và **kỹ thuật** (chạy pipeline, lineage tự động, tìm lỗi). Một người làm quan sát viên giữ phiếu chấm.
+Phân công theo TODO-LAB3.md; chỉ dùng tên GitHub trong bản công khai.
 
-| STT | Tên GitHub | Họ và tên (bản riêng) | MSSV (bản riêng) | Mảng trong lab | Phần việc phụ trách |
-|---:|---|---|---|---|---|
-| 1 | PhiHoangNamRaymond| Phí Hoàng Nam| 2A202603435| | |
-| 2 | kite1143| Nguyễn Tuấn Kiệt| 2A202603417| | |
-| 3 | SonVinUni| Võ Sỹ Thái Sơn| 2A202603623| | |
+| STT | Tên GitHub | Mảng trong lab | Phần việc phụ trách |
+| ---: | --- | --- | --- |
+| 1 | PhiHoangNamRaymond | Nghiệp vụ A, tổng hợp | Glossary, hợp đồng chuyen_di, mục Glossary & catalog trong charter, tổng hợp tự kiểm và chuẩn bị nộp. |
+| 2 | kite1143 | Nghiệp vụ B, quan sát viên | Catalog, lineage vẽ tay, golden record tài xế, chấm phiếu quan sát. |
+| 3 | SonVinUni | Kỹ thuật | Pipeline, lineage tự động, phân tích SQL, đối chiếu lineage và bảng mức trưởng thành. |
 
 ## Vai trong ba ca
 
-Vai đổi sau mỗi ca: **dẫn** (giữ nhịp, giữ câu hỏi), **ghi** (điền file kiểm tra nhanh), **trình bày** (nói thay nhóm), **phản biện** (tìm chỗ yếu trong lập luận).
+Chưa có dữ liệu về vai đã đảm nhiệm thực tế. Bảng dưới là phương án luân phiên đề xuất, không phải xác nhận hoạt động đã diễn ra. Nhóm có 3 người nên người ghi kiêm trình bày.
 
 | Ca | Dẫn | Ghi | Trình bày | Phản biện |
-|---|---|---|---|---|
-| Ca 1 · PHE | | | | |
-| Ca 2 · Citigroup | | | | |
-| Ca 3 · Target Canada | | | | |
+| --- | --- | --- | --- | --- |
+| Ca 1 · PHE | PhiHoangNamRaymond | kite1143 | kite1143 | SonVinUni |
+| Ca 2 · Citigroup | kite1143 | SonVinUni | SonVinUni | PhiHoangNamRaymond |
+| Ca 3 · Target Canada | SonVinUni | PhiHoangNamRaymond | PhiHoangNamRaymond | kite1143 |
 
 ## INDIVIDUAL
 
-Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được. Bài viết cá nhân nộp riêng trên LMS.
+### @PhiHoangNamRaymond
 
-### @ten-github
+- **Phần tôi đã đóng góp:** Đã chuẩn bị với hỗ trợ AI bản nháp 10 thuật ngữ, hợp đồng chuyen_di, mục Glossary & catalog của charter, thông tin phân công và kết quả tự kiểm. Nội dung nghiệp vụ đang chờ nhóm duyệt; chưa xác nhận nộp LMS hoặc push GitHub.
+- **Điều tôi học được:** [Nháp để cá nhân xác nhận] Một tên chỉ số cần sự kiện, khoảng thời gian và nguồn cụ thể. Hợp đồng phải ghi rõ đơn vị, ngưỡng đo và đầu mối nhận thay đổi; bảng qua kiểm hình thức vẫn cần người chịu trách nhiệm duyệt nội dung.
 
-- **Phần tôi đã đóng góp**
-- **Điều tôi học được**
+### @kite1143
 
-Fork của bài lab hiển thị công khai. Dùng tên GitHub và để trống hai cột họ tên, MSSV trong bản đẩy lên fork. Nếu lớp cần các thông tin này, điền vào bản riêng và gửi qua kênh do giảng viên chỉ định.
+- **Phần tôi đã đóng góp:** Thành viên tự bổ sung theo hoạt động thực tế.
+- **Điều tôi học được:** Thành viên tự bổ sung.
+
+### @SonVinUni
+
+- **Phần tôi đã đóng góp:** Thành viên tự bổ sung theo hoạt động thực tế.
+- **Điều tôi học được:** Thành viên tự bổ sung.

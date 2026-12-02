@@ -2,15 +2,15 @@
 
 > Ví dụ hư cấu ở CaseCo. Ghi chép của nhóm trong giờ lab, xuất từ trang lab-ngay-3.html.
 
-**Nhóm:** 
-**Ngày:** 
+**Nhóm:** ABCXYZ
+**Ngày:** 02/12/2026
 
 ## Phân công
 
 | Mảng | Người làm |
 | --- | --- |
-| Nghiệp vụ: thuật ngữ, catalog, golden record | |
-| Kỹ thuật: chạy pipeline, lineage tự động, tìm lỗi | |
+| Nghiệp vụ: thuật ngữ, catalog, golden record | PhiHoangNamRaymond (thuật ngữ, hợp đồng); kite1143 (catalog, lineage vẽ tay, golden record) |
+| Kỹ thuật: chạy pipeline, lineage tự động, tìm lỗi | SonVinUni |
 
 ## Câu hỏi kỹ thuật
 
