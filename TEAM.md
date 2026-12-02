@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 03
 
-- **Tên nhóm**
-- **Lớp**
+- **Tên nhóm** ABCXYZ
+- **Lớp** L3 Track 5
 
 ## Thành viên và mảng trong Lab 3
 
@@ -9,8 +9,9 @@
 
 | STT | Tên GitHub | Họ và tên (bản riêng) | MSSV (bản riêng) | Mảng trong lab | Phần việc phụ trách |
 |---:|---|---|---|---|---|
-| 1 | | | | | |
-| 2 | | | | | |
+| 1 | PhiHoangNamRaymond| Phí Hoàng Nam| 2A202603435| | |
+| 2 | kite1143| Nguyễn Tuấn Kiệt| 2A202603417| | |
+| 3 | SonVinUni| Võ Sỹ Thái Sơn| 2A202603623| | |
 
 ## Vai trong ba ca
 
