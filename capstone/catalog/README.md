@@ -21,8 +21,8 @@ Quy tắc, kiểm tra tự động sẽ báo lỗi nếu sai:
 | doanh_thu_theo_kenh | Tổng hợp theo ngày kết thúc chuyến và kênh: số chuyến hoàn thành và tổng `so_tien` thanh toán thành công (`LEFT JOIN`) | Giám đốc Tài chính | Steward dữ liệu Tài chính | Data Engineering | Không | ngay, kenh, so_chuyen, doanh_thu_vnd | du-lieu/sql/03_doanh_thu_theo_kenh.sql |
 | dashboard_doanh_thu | Báo cáo doanh thu và số chuyến theo tuần (bắt đầu thứ Hai) và kênh, kèm % thay đổi so với tuần trước | Trưởng nhóm Phân tích kinh doanh | Steward dữ liệu Phân tích kinh doanh | Data Engineering | Không | tuan_bat_dau, kenh, so_chuyen, doanh_thu_vnd, thay_doi_pct | du-lieu/sql/04_dashboard_doanh_thu.sql |
 | phan_bo_ngan_sach | Tỷ trọng doanh thu từng kênh trên tuần gần nhất của dashboard để phục vụ phân bổ ngân sách quảng cáo | Trưởng Marketing | Steward dữ liệu Marketing | Data Engineering | Không | kenh, doanh_thu_vnd, ty_le_ngan_sach_pct | du-lieu/sql/05_phan_bo_ngan_sach.sql |
-| tai_xe_ung_dung | Hồ sơ tài xế từ ứng dụng tài xế (`tai_xe_id`, `ho_ten`, `sdt`, `bien_so`, `cap_nhat`; có bản ghi trùng đuôi `-B`) | | | | Có | | Ứng dụng tài xế |
-| tai_xe_ho_so | Hồ sơ pháp lý tài xế do Nhóm Quản lý tài xế lưu (`tai_xe_id`, `ho_ten`, `sdt`, `bien_so`, `cap_nhat`) | | | | Có | | Nhóm Quản lý tài xế |
-| tai_xe_thanh_toan | Thông tin tài xế trong hệ thống thanh toán (`tai_xe_id`, `ho_ten`, `sdt`, `tai_khoan_nhan_tien`, `cap_nhat`) | | | | Có | | Hệ thống thanh toán |
+| tai_xe_ung_dung | Hồ sơ tài xế từ ứng dụng tài xế (`tai_xe_id`, `ho_ten`, `sdt`, `bien_so`, `cap_nhat`; có bản ghi trùng đuôi `-B`) | Trưởng khối Vận hành | Steward dữ liệu Vận hành | IT | Có | tai_xe_id, ho_ten, sdt, bien_so | Ứng dụng tài xế |
+| tai_xe_ho_so | Hồ sơ pháp lý tài xế do Nhóm Quản lý tài xế lưu (`tai_xe_id`, `ho_ten`, `sdt`, `bien_so`, `cap_nhat`) | Trưởng khối Vận hành | Steward dữ liệu Vận hành | IT | Có | tai_xe_id, ho_ten, sdt, bien_so | Nhóm Quản lý tài xế |
+| tai_xe_thanh_toan | Thông tin tài xế trong hệ thống thanh toán (`tai_xe_id`, `ho_ten`, `sdt`, `tai_khoan_nhan_tien`, `cap_nhat`) | Giám đốc Tài chính | Steward dữ liệu Tài chính | IT | Có | tai_xe_id, sdt, tai_khoan_nhan_tien | Hệ thống thanh toán |
 
 Cột CDE: ghi tên các cột là phần tử dữ liệu trọng yếu (sai thì ảnh hưởng lớn, hoặc vào báo cáo quan trọng), ví dụ `gia_cuoc_vnd`.

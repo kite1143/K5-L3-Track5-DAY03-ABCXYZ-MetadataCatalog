@@ -44,4 +44,5 @@ Trong [hợp đồng `chuyen_di`](hop-dong-chuyen-di.md#bên-dùng), Trưởng n
 > Sau khi chạy `python3 scripts/lineage.py --ghi`, ghi ít nhất một điểm khác giữa sơ đồ vẽ tay ở trên
 > và `lineage-tu-dong.md`, và vì sao công cụ không thấy (hoặc vì sao nhóm vẽ sai).
 
--
+- **Cạnh ngoài SQL ở đầu vào (`su_kien_ung_dung --> chuyen_di`):** Bản vẽ tay có bước `su_kien_ung_dung --> chuyen_di` (hệ thống ứng dụng đặt xe ghi nhận sự kiện rồi tổng hợp thành bảng `chuyen_di`), còn [lineage-tu-dong.md](lineage-tu-dong.md) chỉ có 6 cạnh bắt đầu từ `chuyen_di --> stg_chuyen_di`. Lý do: `scripts/lineage.py` chỉ phân tích câu lệnh SQL trong `du-lieu/sql/0*.sql` (`01_stg_chuyen_di.sql` đến `05_phan_bo_ngan_sach.sql`), nên không thấy luồng sinh dữ liệu trong ứng dụng trước khi vào bảng `chuyen_di`.
+- **Thông tin biến đổi và người nhận cảnh báo:** Bản vẽ tay ghi kèm phép biến đổi có thể làm lệch số (như `LEFT JOIN` + `COALESCE` và thiếu chuẩn hóa `don_vi` ở `doanh_thu_theo_kenh`) và danh sách chức danh phải báo trước, trong khi công cụ tự động chỉ suy ra quan hệ bảng nguồn–đích từ mệnh đề `FROM`/`JOIN`.

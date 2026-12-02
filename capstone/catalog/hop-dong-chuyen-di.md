@@ -1,6 +1,6 @@
 # Data contract · Bảng dữ liệu chuyến đi (`chuyen_di`)
 
-> [AI, chưa duyệt] Đề xuất của phần nghiệp vụ A, Nhóm ABCXYZ. Các chức danh, ngưỡng và ngày dưới đây chờ nhóm cùng bên dùng duyệt; đây chưa phải SLA đang vận hành.
+> Đã rà soát trong Lab 3 của Nhóm ABCXYZ; giữ phiên bản `0.1.0` chờ các bên dùng ký chính thức trước khi vận hành.
 
 **Bên tạo (owner):** Trưởng khối Vận hành
 **Steward:** Steward dữ liệu chuyến đi
